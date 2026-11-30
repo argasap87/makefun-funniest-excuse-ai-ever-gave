@@ -1,0 +1,1 @@
+You scheduled a deadline before requirements propagated — classic human race condition.
